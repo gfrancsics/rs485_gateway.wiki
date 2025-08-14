@@ -7,8 +7,8 @@ Problem description
 Solution
 * We have to emulate the energy meter, we have to fake the answeres and fill out the packages with information. Mostly with zeros and in one case we have to inject the consumed energy.
 
-Communication sequences:
-Raw: fe03003f0001a009
+Communication sequences
+"Raw: fe03003f0001a009
 Request from Inverter
 SlaveID: FE
 Function: 03
@@ -21,7 +21,8 @@ Function: 03
 Length: 01
 Data: 00
 CRC: 50AC
-Raw: fe03020000ac50
+Raw: fe03020000ac50"
+
 
 
 
