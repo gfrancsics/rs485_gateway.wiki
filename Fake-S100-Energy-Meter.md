@@ -45,49 +45,57 @@ Response to
 * Data: 00000000000000000000000000000000000
 
 Communication sequences 00061
-Raw: fe0300610003401a
-Request from Inverter
-SlaveID: FE
-Function: 03
-Address: 0061
-Length: 0003
-CRC: 1A40
-Response to
-SlaveID: FE
-Function: 03
-Length: 06
-Data: 000000000000
-Raw: FE03060000000000006481
 
-comminication sequences 0077
-Raw: fe0300770001201f
 Request from Inverter
-SlaveID: FE
-Function: 03
-Address: 0077
-Length: 0001
-CRC: 1F20
+* Raw: fe0300610003401a
+* SlaveID: FE
+* Function: 03
+* Address: 0061
+* Length: 0003
+* CRC: 1A40
+
 Response to
-SlaveID: FE
-Function: 03
-Length: 02
-Data: 0000
-Raw: FE03020000AC50
+* Raw: FE03060000000000006481
+* SlaveID: FE
+* Function: 03
+* Length: 06
+* Data: 000000000000
+
+
+Communication sequences 0077
+
+Request from Inverter
+* Raw: fe0300770001201f
+* SlaveID: FE
+* Function: 03
+* Address: 0077
+* Length: 0001
+* CRC: 1F20
+
+Response to
+* Raw: FE03020000AC50
+* SlaveID: FE
+* Function: 03
+* Length: 02
+* Data: 0000
 
 Communication sequences 0164
-Raw: fe03016400081020
+
 Request from Inverter
-SlaveID: FE
-Function: 03
-Address: 0164
-Length: 0008
-CRC: 2010
-Response from Meter
-SlaveID: FE
-Function: 03
-Length: 10 (16 bytes)
-Data: xxxxxxxx0000000000000000xxxxxxxx
-Raw: fe0310xxxxxxxx0000000000000000xxxxxxxxCRC
+* Raw: fe03016400081020
+* SlaveID: FE
+* Function: 03
+* Address: 0164
+* Length: 0008
+* CRC: 2010
+
+Response to
+* Raw: fe0310xxxxxxxx0000000000000000xxxxxxxxCRC
+* SlaveID: FE
+* Function: 03
+* Length: 10 (16 bytes)
+* Data: xxxxxxxx0000000000000000xxxxxxxx
+
 
 
 
