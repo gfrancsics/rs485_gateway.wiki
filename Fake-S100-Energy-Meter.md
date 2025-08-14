@@ -96,6 +96,8 @@ Response to
 * Length: 10 (16 bytes)
 * Data: xxxxxxxx0000000000000000xxxxxxxx
 
+Register map
+
 
 
 
