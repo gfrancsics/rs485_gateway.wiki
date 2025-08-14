@@ -74,6 +74,20 @@ Length: 02
 Data: 0000
 Raw: FE03020000AC50
 
+Communication sequences 0164
+Raw: fe03016400081020
+Request from Inverter
+SlaveID: FE
+Function: 03
+Address: 0164
+Length: 0008
+CRC: 2010
+Response from Meter
+SlaveID: FE
+Function: 03
+Length: 10 (16 bytes)
+Data: xxxxxxxx0000000000000000xxxxxxxx
+Raw: fe0310xxxxxxxx0000000000000000xxxxxxxxCRC
 
 
 
