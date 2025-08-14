@@ -5,23 +5,76 @@ Problem description
 * Other problem that the official configuration interface iSolarCloud or WinetS are not capable to setup the energy meter type.
 
 Solution
-* We have to emulate the energy meter, we have to fake the answeres and fill out the packages with information. Mostly with zeros and in one case we have to inject the consumed energy.
+* We have to emulate the energy meter, we have to fake the answers and fill out the packages with information. Mostly with zeros and in one case we have to inject the consumed energy.
 
-Communication sequences
-"Raw: fe03003f0001a009
+Communication sequences 003f
+
+Request from Inverter
+* Raw: fe03003f0001a009
+* SlaveID: FE
+* Function: 03
+* Address: 003F
+* Length: 0001
+* CRC: 09A0
+
+Response from Meter
+* Raw: fe03020000ac50
+* SlaveID: FE
+* Function: 03
+* Length: 02
+* Data: 00
+* CRC: 50AC
+* Data: 00
+* CRC: 50AC
+
+Communication sequences 000a
+
+Request from Inverter
+* Raw: fe03000a000c71c2
+* SlaveID: FE
+* Function: 03
+* Address: 000A
+* Length: 000C
+* CRC: C271
+
+Response to
+* Raw: FE03180000000000000000000000000000000000000000000000006F1F
+* SlaveID: FE
+* Function: 03
+* Length: 18
+* Data: 00000000000000000000000000000000000
+
+Communication sequences 00061
+Raw: fe0300610003401a
 Request from Inverter
 SlaveID: FE
 Function: 03
-Address: 003F
-Length: 0001
-CRC: 09A0
-Response from Meter
+Address: 0061
+Length: 0003
+CRC: 1A40
+Response to
 SlaveID: FE
 Function: 03
-Length: 01
-Data: 00
-CRC: 50AC
-Raw: fe03020000ac50"
+Length: 06
+Data: 000000000000
+Raw: FE03060000000000006481
+
+comminication sequences 0077
+Raw: fe0300770001201f
+Request from Inverter
+SlaveID: FE
+Function: 03
+Address: 0077
+Length: 0001
+CRC: 1F20
+Response to
+SlaveID: FE
+Function: 03
+Length: 02
+Data: 0000
+Raw: FE03020000AC50
+
+
 
 
 
