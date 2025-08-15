@@ -100,6 +100,27 @@ Response from GW
 * Length: 10 (16 bytes)
 * Data: xxxxxxxx0000000000000000xxxxxxxx
 
+# Communication between GW and Power Meter
+
+## Reading service 03
+
+Request from GW
+* Raw:020320040004CRC
+* SlaveID: 02
+* ServiceID: 03
+* Address:
+* 2004H:high byte P(kW)
+* 2005H:low byte P(kW)
+* 2006H:high byte Q(kW)
+* 2007H:low byte Q(kW)
+
+Response from Meter
+* Raw:020308xxxxxxxxyyyyyyyyCRC
+* SlaveID: 02
+* ServiceID: 03
+* P->x
+* Q->y
+
 # Register map
 
 ![alt](https://github.com/gfrancsics/rs485_gateway/blob/main/docs/register_map.png)
