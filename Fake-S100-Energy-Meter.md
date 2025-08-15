@@ -130,7 +130,7 @@ Response from Meter
 2. byte: Function code
 3. byte: Start address high
 4. byte: Start address low
-5. byte: Nr of registers high
+5. byte: Nr of registers high (not nr of bytes!)
 6. byte: Nr of registers low
 7. byte: CRC high
 8. byte: CRC low
@@ -138,12 +138,11 @@ Response from Meter
 ## Structure of 03h read function response
 1. byte: Address
 2. byte: Function code
-3. byte: Data length high
-4. byte: Data length low
-5. byte: Register data high
-6. byte: Register data low
-7. byte: CRC high
-8. byte: CRC low
+3. byte: Data length (in bytes)
+4. byte: Register data high
+5. byte: Register data low
+6. byte: CRC high
+7. byte: CRC low
 
 # Register map of DDSU666
 
