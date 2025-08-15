@@ -121,6 +121,30 @@ Response from Meter
 * P->x
 * Q->y
 
+# Rs485 function codes
+* 03h: read one or more registers
+* 10h: write multiple registers continuously
+
+## Structure of 03h read function request
+1. byte: Address 
+2. byte: Function code
+3. byte: Start address high
+4. byte: Start address low
+5. byte: Nr of registers high
+6. byte: Nr of registers low
+7. byte: CRC high
+8. byte: CRC low
+
+## Structure of 03h read function response
+1. byte: Address
+2. byte: Function code
+3. byte: Data length high
+4. byte: Data length low
+5. byte: Register data high
+6. byte: Register data low
+7. byte: CRC high
+8. byte: CRC low
+
 # Register map of DDSU666
 
 ![alt](https://github.com/gfrancsics/rs485_gateway/blob/main/docs/register_map.png)
