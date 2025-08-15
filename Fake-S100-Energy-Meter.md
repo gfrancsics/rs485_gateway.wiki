@@ -121,7 +121,7 @@ Response from Meter
 * P->x
 * Q->y
 
-# Register map
+# Register map of DDSU666
 
 ![alt](https://github.com/gfrancsics/rs485_gateway/blob/main/docs/register_map.png)
 
