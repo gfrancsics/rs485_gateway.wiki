@@ -98,7 +98,11 @@ Response to
 
 Register map
 
+![alt](https://github.com/gfrancsics/rs485_gateway/blob/main/docs/register_map.png)
 
+Timing diagram
+
+![alt](https://github.com/gfrancsics/rs485_gateway/blob/main/docs/timing_diagram.png)
 
 
 
